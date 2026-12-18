@@ -24,6 +24,13 @@
     "claude"
   ],
   "homepage": "https://designprotocol.substack.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dragoon0x/design-protocol-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dragoon0x/design-protocol-mcp/issues"
+  },
   "license": "MIT",
   "scripts": {
     "build": "tsc",
