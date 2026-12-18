@@ -5,6 +5,7 @@
  */
 import { strict as assert } from "node:assert";
 import { spawn } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { Client, StreamableHTTPClientTransport } from "@modelcontextprotocol/client";
 import { getDefaultEnvironment, StdioClientTransport } from "@modelcontextprotocol/client/stdio";
 
@@ -22,7 +23,10 @@ const EXPECTED_TOOLS = [
 type Content = { type: string; text?: string }[];
 const textOf = (r: { content?: unknown }) => ((r.content as Content) ?? []).map(c => c.text ?? "").join("\n");
 
+const PKG_VERSION = (JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as { version: string }).version;
+
 async function exercise(client: Client, label: string) {
+  assert.equal(client.getServerVersion()?.version, PKG_VERSION, `${label}: server version should match package.json`);
   const { tools } = await client.listTools();
   assert.deepEqual(tools.map(t => t.name).sort(), EXPECTED_TOOLS, `${label}: tool list`);
 

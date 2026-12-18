@@ -5,6 +5,8 @@
  *
  * stdio by default (npx / local clients). Streamable HTTP with --http, TRANSPORT=http, or PORT set.
  */
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { createMcpExpressApp } from "@modelcontextprotocol/express";
 import { toNodeHandler } from "@modelcontextprotocol/node";
 import { createMcpHandler, McpServer } from "@modelcontextprotocol/server";
@@ -16,8 +18,13 @@ import { registerAdvisorTools } from "./tools/advisor.js";
 import { registerArticleTools } from "./tools/articles.js";
 import { registerFrameworkTools } from "./tools/frameworks.js";
 
-const NAME = "design-protocol-mcp";
-const VERSION = "0.1.0";
+// package.json sits one level above both src/ and dist/, and ships in the npm package
+const pkg = JSON.parse(readFileSync(fileURLToPath(new URL("../package.json", import.meta.url)), "utf8")) as {
+  name: string;
+  version: string;
+};
+const NAME = pkg.name;
+const VERSION = pkg.version;
 
 const INSTRUCTIONS = `You are connected to The Protocol (${SOURCE_URL}): ${ARTICLES.length} articles and ${FRAMEWORKS.length} curated frameworks on crypto/web3 product design, UX, brand, positioning, design systems, design leadership, and design's role in growth and fundraising.
 
