@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>In The Protocol's 15-Minute Design Audit, which total score range carries the label "You're Bleeding Users"? Answer in the form N-M.</question>
+    <answer>6-10</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Score this 15-Minute Design Audit: answers in order are 1,0,0,2,1,0,2,2,1,2. Which section does the audit name as the blocker? Give the section name.</question>
+    <answer>Positioning</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In the detailed assessment of The Protocol's Design Maturity Index, two areas get the highest weight. One is Positioning & Strategy. What is the other?</question>
+    <answer>Conversion Optimization</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which company does The Protocol give as the example of a Level 4 "Category Defining" design organization?</question>
+    <answer>Stripe</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>According to The Protocol's article on onboarding archetypes, roughly what share of users abandon during educational onboarding? Answer as a percentage.</question>
+    <answer>80%</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The Protocol argues teams need a design equivalent of code review. How many items are on the checklist it says every design review should hit?</question>
+    <answer>8</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In The Protocol's brand consistency scoring system, how many points out of 100 does a correct, current logo earn in the visual identity score?</question>
+    <answer>20</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the title of the earliest substantive article in The Protocol's archive (ignoring the "coming soon" placeholder)?</question>
+    <answer>Positioning Before Design</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The Protocol published an article on 2026-06-06 about the moment between signing and confirmation. How many things does it say a loading state has to do?</question>
+    <answer>4</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In The Protocol's "Three Landing Page Patterns", which pattern type does it say to start with before product-market fit, when you need believers and builders who understand what you're building? Give the type's name.</question>
+    <answer>Technical Spec Sheet</answer>
+  </qa_pair>
+</evaluation>

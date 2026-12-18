@@ -1,0 +1,321 @@
+{
+  "frameworks": [
+    {
+      "id": "15-minute-design-audit",
+      "name": "The 15-Minute Design Audit",
+      "sourceSlug": "the-15-minute-design-audit",
+      "category": "audit",
+      "summary": "Ten honest questions, each scored 0-2, that find a product's biggest design-driven growth blocker across three areas: Positioning, Stage Alignment and Execution Quality.",
+      "whenToUse": "A quick health check of a live product or landing page. Use it when a team asks 'is design holding us back?' or 'where should we start?'. Score it with design_score_audit.",
+      "steps": [
+        { "title": "Score each question 0-2", "detail": "0 = No/Rarely, 1 = Sometimes/Partially, 2 = Yes/Consistently. Answer honestly." },
+        { "title": "Sum each section", "detail": "A: Positioning (Q1-3, max 6). B: Stage Alignment (Q4-6, max 6). C: Execution Quality (Q7-10, max 8)." },
+        { "title": "Read the total band", "detail": "16-20 executing well, 11-15 specific gaps, 6-10 bleeding users, 0-5 start over." },
+        { "title": "Fix the lowest section first", "detail": "The weakest section is the blocker. Apply its fixes and quick win before anything else." }
+      ],
+      "audit": {
+        "scale": "0 = No/Rarely, 1 = Sometimes/Partially, 2 = Yes/Consistently",
+        "sections": [
+          {
+            "id": "A",
+            "name": "Positioning",
+            "questions": [1, 2, 3],
+            "max": 6,
+            "lowThreshold": 2,
+            "problem": "Nobody understands what you do or why they should care.",
+            "whyItHurts": "Doesn't matter how good your product is if people can't figure out what it does in 10 seconds.",
+            "fixes": [
+              "Rewrite your headline to state the outcome, not the technology",
+              "Remove all jargon from above the fold",
+              "Test it on someone who doesn't know crypto. If they can't explain it back, rewrite again."
+            ],
+            "quickWin": "Change your hero headline right now. Make it pass the \"drunk friend test\": could you explain this to a drunk friend and have them remember it tomorrow?"
+          },
+          {
+            "id": "B",
+            "name": "Stage Alignment",
+            "questions": [4, 5, 6],
+            "max": 6,
+            "lowThreshold": 2,
+            "problem": "You're building for the wrong stage or the wrong users.",
+            "whyItHurts": "You're either over-designed and intimidating early users, or under-designed and losing credibility with growth-stage users.",
+            "fixes": [
+              "Write down your actual user count and revenue",
+              "Look at your design and be honest: does it match that reality?",
+              "If you're pre-product market fit, strip out everything that isn't core product",
+              "If you're post-PMF, invest in polish and trust signals"
+            ],
+            "quickWin": "Add a no-wallet-required demo or testnet version. Remove friction for curious users."
+          },
+          {
+            "id": "C",
+            "name": "Execution Quality",
+            "questions": [7, 8, 9, 10],
+            "max": 8,
+            "lowThreshold": 4,
+            "problem": "Your design decisions are technically bad, not strategically bad.",
+            "whyItHurts": "Small execution issues compound. Slow loads, broken mobile, confusing flows: each one costs you 20-30% of potential users.",
+            "fixes": [
+              "Run your site through PageSpeed Insights. Fix what it tells you to fix.",
+              "Test your entire flow on mobile. Fix the three worst moments.",
+              "Write error messages that actually tell people what to do next."
+            ],
+            "quickWin": "Audit your site on your phone right now using 4G, not WiFi. Whatever breaks or annoys you, that's killing your mobile users."
+          }
+        ],
+        "questions": [
+          { "n": 1, "section": "A", "text": "Can a complete outsider explain what you do in one sentence after looking at your site for 10 seconds?", "hint": "Not 'they get the vibe'. Can they literally say what you do and who it's for?" },
+          { "n": 2, "section": "A", "text": "Do new users complete their first core action without asking questions in your Discord or reading docs?", "hint": "If people need to ask 'how do I...' for basic tasks, your design is failing at guidance." },
+          { "n": 3, "section": "A", "text": "When you pitch to non-crypto people, do they immediately get the problem you're solving?", "hint": "If you have to explain blockchain benefits before the actual value, you have a positioning problem." },
+          { "n": 4, "section": "B", "text": "Does your design match your current user count?", "hint": "200 users but looks like Coinbase, or 50K users but looks like a weekend hackathon project, is a mismatch." },
+          { "n": 5, "section": "B", "text": "Are you building features users actually asked for, or features that seem 'expected' in your category?", "hint": "Is your roadmap driven by user feedback or by what other protocols have?" },
+          { "n": 6, "section": "B", "text": "Can someone use your core product in under 2 minutes without connecting a wallet?", "hint": "Demo mode, testnet, read-only view. Asking for a wallet before showing value kills conversion." },
+          { "n": 7, "section": "C", "text": "Does every page on your site load in under 2 seconds on mobile?", "hint": "Not your laptop on WiFi. Your actual users' phones." },
+          { "n": 8, "section": "C", "text": "Are your CTAs consistent and obvious without needing to think?", "hint": "'Connect Wallet' shouldn't appear in six places with six different outcomes." },
+          { "n": 9, "section": "C", "text": "Do your error messages actually help people fix the problem?", "hint": "'Transaction failed' is useless. 'Insufficient gas - need 0.05 ETH more' helps." },
+          { "n": 10, "section": "C", "text": "Has anyone outside your team used your product in the last week without asking for help?", "hint": "Real usage. Not team members or advisors who feel obligated to be nice." }
+        ],
+        "bands": [
+          { "min": 16, "max": 20, "label": "You're Executing Well", "meaning": "Your biggest blocker isn't design. It's probably distribution or product-market fit. Your design is doing its job.", "nextStep": "Run growth experiments. Your foundation is solid enough to scale." },
+          { "min": 11, "max": 15, "label": "You Have Specific Gaps", "meaning": "You're not broken, but there are clear weak spots holding you back. Usually one section scored high and another low.", "nextStep": "Look at your lowest-scoring section. That's your blocker." },
+          { "min": 6, "max": 10, "label": "You're Bleeding Users", "meaning": "People are arriving but not converting. Your design is actively working against you. This is where most early-stage web3 projects live.", "nextStep": "Fix your lowest-scoring section immediately. Don't add features. Fix fundamentals." },
+          { "min": 0, "max": 5, "label": "Start Over", "meaning": "Your design is causing more harm than good. You're probably confusing people, asking for too much too soon, or solving a problem nobody understands.", "nextStep": "Strip everything back. One page. One message. One action. Rebuild from there. You need positioning and strategy work before visual design." }
+        ],
+        "realityCheck": "If you scored under 10 and you're trying to raise money or scale users, design is actively costing you opportunities. Later never comes, and the cost compounds."
+      },
+      "pitfalls": [
+        "Scoring generously: the audit only works if answered honestly",
+        "Fixing all three sections at once instead of the lowest one"
+      ]
+    },
+    {
+      "id": "design-critique-framework",
+      "name": "The Design Critique Framework",
+      "sourceSlug": "the-design-critique-framework-for",
+      "category": "critique",
+      "summary": "Five phases that turn design feedback from vague approval or opinion pile-ons into input that improves the work: context, questions, observations, reasoned reactions, and suggestions framed as questions. A facilitator runs it.",
+      "whenToUse": "Reviewing any design: a screen, flow, landing page or brand asset. Use it when giving feedback on someone's work, or to structure an AI critique of a design.",
+      "steps": [
+        { "title": "1. Context first", "detail": "The designer states the problem, the audience, constraints and the stage of the work, plus what kind of feedback they want. Without context, feedback is random." },
+        { "title": "2. Clarifying questions before opinions", "detail": "Questions only. 'What happens if the user has no tokens?' 'Does this state exist on mobile?' Surfaces missing information and assumptions." },
+        { "title": "3. Observations before judgments", "detail": "Factual, value-free observations. 'There are three different font sizes in this card.' The designer captures them without defending." },
+        { "title": "4. Reactions with reasoning", "detail": "State the reaction, then why. 'The hierarchy feels unclear because my eye doesn't know where to go first.' The reasoning matters more than the reaction." },
+        { "title": "5. Suggestions as questions", "detail": "'What if the primary action was more prominent?' Respects the designer's ownership and invites exploration instead of debate." },
+        { "title": "Facilitator", "detail": "Someone runs (not participates in) the session: keeps time, enforces phases, draws out quieter people, prevents pile-ons. Rotate the role." },
+        { "title": "Designer's job", "detail": "Come prepared, listen without defending, separate feedback from decisions, follow up with what changed and why." }
+      ],
+      "pitfalls": [
+        "Critique becomes a debate between two people",
+        "Feedback is too nice (a safety problem) or too harsh (no acknowledgement of what works)",
+        "Scope creep into 'should we even build this?'",
+        "Seniority dominates: have junior people speak first or collect written feedback first"
+      ],
+      "extras": {
+        "async": "Designer records a walkthrough with full context; feedback goes in a structured doc with sections for questions, observations and reactions; set a deadline; designer synthesizes and responds once.",
+        "cadence": "Weekly by default. Major flows get dedicated 30-minute sessions. Small things can stay in Slack or Figma comments."
+      }
+    },
+    {
+      "id": "design-review-checklist",
+      "name": "The Design Review Checklist",
+      "sourceSlug": "the-design-review-nobody-does",
+      "category": "critique",
+      "summary": "The design equivalent of code review: a fixed checklist run on every piece of design work before it ships, so design debt gets caught before it compounds.",
+      "whenToUse": "Before shipping any screen or flow, or when reviewing a design in a PR. Pairs with the Critique Framework.",
+      "steps": [
+        { "title": "Consistency", "detail": "Does this match existing patterns in the product? If it deviates, is that intentional and justified?" },
+        { "title": "Hierarchy", "detail": "Is it clear what's most important on each screen? Where does the eye go first? Is that right?" },
+        { "title": "Copy", "detail": "Does the text make sense? Is it consistent with our voice? Are labels clear?" },
+        { "title": "States", "detail": "Empty, loading, error and success states, plus edge cases that aren't the happy path." },
+        { "title": "Accessibility", "detail": "Is contrast sufficient? Are touch targets big enough? Does it work without color as the only indicator?" },
+        { "title": "Responsive", "detail": "Mobile, tablet, small laptop, large monitor. Where does it break?" },
+        { "title": "Technical", "detail": "Buildable in reasonable time? Any expensive animations or interactions? Does engineering see problems?" },
+        { "title": "Brand", "detail": "Does this feel like our product? Would users recognize this as us?" }
+      ],
+      "pitfalls": [
+        "Skipping review for speed: the time saved gets spent later fixing problems, with interest",
+        "Founders overriding everything turns review into performance"
+      ],
+      "extras": {
+        "whoAttends": "The designer, another designer if you have one, the engineer who will build it, someone representing users (PM or support). Founder/design lead observes for brand alignment.",
+        "startingFromZero": "Pick one project, schedule 30 minutes before it ships, run the checklist, track what it caught. Build the habit before the process."
+      }
+    },
+    {
+      "id": "design-maturity-index",
+      "name": "The Design Maturity Index",
+      "sourceSlug": "the-design-maturity-index",
+      "category": "strategy",
+      "summary": "Five levels of design maturity, each matched to a business stage. Companies that match design investment to stage scale; companies too far behind or ahead plateau.",
+      "whenToUse": "Deciding what design work, hires and budget a company needs now, or evaluating a startup's design during diligence. Tells you what to build and what to skip at each stage.",
+      "steps": [
+        { "title": "Level 0: Proof of Concept", "detail": "Pre-product, 0-100 users. Goal: validate core assumption. Need: one core flow that works, minimal branding (any two colors, system fonts), founder-designed is fine, zero documentation. Don't need: designer, design system, animations, pixel perfection, responsive (pick desktop OR mobile). Example: Uniswap V1, two inputs and a button." },
+        { "title": "Level 1: Functional Foundation", "detail": "Pre-seed to Seed, 100-1K users. Goal: prove PMF. Need: positioning clarity, consistent core patterns, trust signals, one part-time/contract designer (10-20 hrs/week), a landing page that converts (>20%) with one primary CTA, basic identity (logo, 2-3 colors, 2 fonts max), mobile OR desktop optimized. Example: Phantom at launch." },
+        { "title": "Level 2: Growth Ready", "detail": "Seed to Series A, 1K-10K users. Goal: scale what works. Need: conversion optimization (landing >30%, onboarding >50%, first action >70%), design for the NEXT users not current ones, basic component library, a full-time mid-senior designer, brand differentiation, mobile AND desktop, self-serve onboarding, trust infrastructure. Example: Rainbow." },
+        { "title": "Level 3: Market Competitive", "detail": "Series A to B, 10K-100K users. Goal: win market position. Need: design team of 2-4, a real design system that matches code, research and brand capabilities, multi-product coordination, enterprise-grade trust if B2B, data-driven optimization, design at leadership level. Example: Coinbase at Series A-B." },
+        { "title": "Level 4: Category Defining", "detail": "Series B+, 100K+ users. Goal: define standards. Need: design org of 5-15, design as moat (others copy you), published design system, content/motion/illustration excellence, design culture, thought leadership, research team, design ops. Example: Stripe." },
+        { "title": "Quick assessment", "detail": "Answer: stage, users, design team size, design system maturity, whether conversion is tracked, landing page conversion. Mostly-Level-N answers means Level N." },
+        { "title": "Detailed assessment (score each 0-4)", "detail": "Positioning & Strategy (2x weight), Design Team (1x), Design Quality (1.5x), Design System (1x), Conversion Optimization (2x), Brand Differentiation (1.5x)." },
+        { "title": "Close the gap", "detail": "Level 0→1: clarify positioning (80% of the work), consistent core, contractor, fix landing page, basic trust (1-2 months). 1→2: hire full-time designer, design for next users, optimize conversion, basic library, differentiate brand, both platforms (3-6 months). 2→3: hire team, real design system, research/brand, design leadership (6-12 months). 3→4: design org, moat, thought leadership, VP-level leadership (12-24 months)." }
+      ],
+      "pitfalls": [
+        "Skipping levels: design team before positioning, design system before patterns stabilize, polish before PMF",
+        "Measuring polish at Level 0-1; not measuring conversion at Level 2-3",
+        "Wrong role for stage: VP of Design at pre-seed, still a contractor at Series A",
+        "Design by committee: one person owns design decisions (founder at L0-1, designer at L1-3, design lead at L3-4)"
+      ],
+      "extras": {
+        "idealMatch": "Pre-seed (0-100 users): Level 0-1, $0-10K. Seed (100-1K): Level 1, $5-15K/mo. Pre-Series A (1K-10K): Level 2, $10-20K/mo. Series A (10K-100K): Level 2-3, $40-80K/mo. Series B (100K+): Level 3-4, $150K+/mo.",
+        "greenFlagForInvestors": "Design maturity matches or leads stage by one level."
+      }
+    },
+    {
+      "id": "what-you-can-skip-at-0-to-1",
+      "name": "What You Can Skip at 0→1",
+      "sourceSlug": "what-you-can-skip-at-01",
+      "category": "strategy",
+      "summary": "At 0→1 the goal is proof, not perfection. Skip almost everything except a working core function, basic usability and minimum trust signals. Total design time: about 1-5 days.",
+      "whenToUse": "An early-stage team (zero to ~100 users) asks what to design, is delaying launch for polish, or a technical founder thinks they need a designer before shipping.",
+      "steps": [
+        { "title": "Skip visual polish", "detail": "Custom colors (use Tailwind defaults), custom typography (system fonts), logo, illustrations, animations. Do them after PMF." },
+        { "title": "Skip copy perfection", "detail": "Polished marketing copy, perfect error messages, educational content. Functional descriptions are enough." },
+        { "title": "Skip non-core features and infra", "detail": "Accounts/auth (wallet connection is enough), search until 50+ items, filters/sorting, caching, CDN, DB optimization." },
+        { "title": "Keep the must-haves", "detail": "Clear core action, functional core flow, basic visual hierarchy, readable text (16px+, good contrast), one sentence on what it does and who it's for, one obvious CTA, a contact method, a feedback mechanism, basic error handling." },
+        { "title": "Ship on a 4-week rhythm", "detail": "Weeks 1-2 build core function, week 3 make it usable without you explaining, week 4 put it in front of 10 people, then iterate on feedback only." },
+        { "title": "Know when to stop skipping", "detail": "Core concept validated (repeat use, word of mouth), PMF indicators (retention, organic growth), and current design limiting growth. Then invest properly." }
+      ],
+      "pitfalls": [
+        "'First impressions matter': at 0→1 you're testing with believers, who care if it works",
+        "'I need design to compete': you're not competing yet, you're proving the concept",
+        "If more than 30% of your todo list is polish, you're over-designing"
+      ]
+    },
+    {
+      "id": "positioning-before-design",
+      "name": "Positioning Before Design",
+      "sourceSlug": "positioning-before-design",
+      "category": "positioning",
+      "summary": "Most 'design problems' that stop conversion are positioning problems. Answer four questions and pass four tests before spending on visual design.",
+      "whenToUse": "A landing page isn't converting, a team wants a redesign or rebrand, the homepage speaks to several audiences, or the product lists every feature at once.",
+      "steps": [
+        { "title": "Q1. What are you?", "detail": "One sentence about what you do today, not the vision. Infrastructure or application? Protocol or product? B2B or B2C?" },
+        { "title": "Q2. Who are you for?", "detail": "Actual humans with actual problems ('DeFi traders managing positions across 5+ protocols'), not 'web3 users'." },
+        { "title": "Q3. What do you replace?", "detail": "Tells you the mental model people already have, their objections, the education needed and the comparison they'll make." },
+        { "title": "Q4. Why now?", "detail": "What changed to make this possible or necessary? If it could have existed five years ago, something is missing." },
+        { "title": "Then: audience → category → wedge → design", "detail": "Pick one primary audience, name the closest existing category ('Stripe for web3'), choose the one dimension you're meaningfully better on, and only then design to amplify it." },
+        { "title": "The four tests", "detail": "30-second test (an outsider can say what it is and who it's for), team alignment test (three people give the same one-liner), focus test (one audience, one value prop on the homepage), competition test (someone can explain how you differ from three competitors)." }
+      ],
+      "pitfalls": [
+        "The multi-audience trap: three value propositions on one homepage",
+        "Feature vomit: listing swap, stake, lend, borrow, farm, bridge... lead with one core job",
+        "Identity crisis: mascot for beginners plus specs for devs plus certifications for institutions",
+        "Redesigning to fix what is really a positioning problem"
+      ]
+    },
+    {
+      "id": "three-landing-page-patterns",
+      "name": "Three Landing Page Patterns",
+      "sourceSlug": "three-landing-page-patterns",
+      "category": "positioning",
+      "summary": "Web3 landing pages that work follow one of three patterns: Technical Spec Sheet (for builders), Consumer Pitch (for end users) or Ecosystem Play (for community). Pick one primary type and commit.",
+      "whenToUse": "Designing or critiquing a homepage or landing page, or deciding how to present a protocol vs. a consumer product.",
+      "steps": [
+        { "title": "Type 1: Technical Spec Sheet", "detail": "For developers. High density, monospace, darker technical palette, grid layout. Hero: one precise technical sentence, 3-5 key specs, code snippet or diagram, 'Read docs'/'Start building' CTA. No lifestyle imagery or emotional appeals. Examples: early Arbitrum, Alchemy." },
+        { "title": "Type 2: Consumer Pitch", "detail": "For end users. Low density, generous whitespace, friendly humanist type, product in use. Hero: benefit-focused headline, product visual, simple CTA. Below: 3-5 benefits, how it works, social proof, trust signals. No jargon. Examples: Coinbase, Phantom." },
+        { "title": "Type 3: Ecosystem Play", "detail": "For community and multi-sided platforms. Medium density, strong brand colors, energetic layout, people and events. Hero: mission, ecosystem stats, participation CTA. Examples: Solana, Optimism. Fails when you have no ecosystem yet." },
+        { "title": "Choose with five questions", "detail": "Primary user (devs → 1, consumers → 2, community → 3), differentiation (tech → 1, UX → 2, network → 3), business model, competition, and stage (pre-PMF → 1, growth → 2, ecosystem building → 3)." },
+        { "title": "Audit your page", "detail": "Look at what the hero leads with, what the imagery shows and what the first CTA is. Each points to a type; they should agree." }
+      ],
+      "pitfalls": [
+        "Type mismatch: a wallet leading with 'EIP-4337 account abstraction' instead of 'Simple and secure'",
+        "Hedging between types on one page",
+        "Copying a successful competitor's type when your product is a different type",
+        "Type 3 too early: 'Join our thriving community' with 50 Discord members",
+        "Wrong language for type: 'magical experience' on a technical page"
+      ]
+    },
+    {
+      "id": "three-onboarding-archetypes",
+      "name": "The Three Onboarding Archetypes",
+      "sourceSlug": "the-three-onboarding-archetypes",
+      "category": "ux",
+      "summary": "Crypto onboarding follows one of three archetypes: Educational (teach upfront), Minimal (get in fast, learn later) or Social (friends teach). Each works for different products; most teams pick the wrong one.",
+      "whenToUse": "Designing a sign-up, wallet creation or first-run flow, or diagnosing drop-off during onboarding.",
+      "steps": [
+        { "title": "Educational", "detail": "Teach wallets, security and seed phrases before creating the wallet. Fewer costly mistakes and tickets, but 80%+ can abandon. Works for high-value custody, complex DeFi, institutional users and regulated flows. Examples: early Coinbase Wallet, Ledger." },
+        { "title": "Minimal", "detail": "One click to a wallet, learn by exploring, contextual tooltips, about 30 seconds to first experience. 70%+ get through, but support load and risky behavior rise. Works for consumer, mobile-first, low initial value and viral products. Examples: Phantom, Rainbow." },
+        { "title": "Social", "detail": "A friend invites you; their activity and the community teach you. High completion and built-in support, but a cold-start problem and less control over education. Works for network-effect and community products. Examples: early Farcaster, friend.tech." },
+        { "title": "Choose with five questions", "detail": "What's at stake (high → Educational, low → Minimal, reputation → Social)? Who's the audience? What's the growth model (paid → Minimal, organic → Minimal/Social, high-touch → Educational)? How complex is the product? What support capacity do you have?" },
+        { "title": "Hybrids", "detail": "Progressive education (start minimal, add education in context, like Phantom) or Social + Minimal (invite-based but frictionless, like Farcaster)." }
+      ],
+      "pitfalls": [
+        "Educational onboarding for a casual consumer product (90% drop-off)",
+        "Minimal onboarding for a complex DeFi product (overwhelmed support, bad outcomes)",
+        "Forcing social onboarding onto a utility product"
+      ]
+    },
+    {
+      "id": "trust-signals-web3",
+      "name": "Trust Signals in Web3",
+      "sourceSlug": "trust-signals-in-web3",
+      "category": "brand",
+      "summary": "Five trust strategies: Brand Recognition, Security Emphasis, Transparency, Polish and Community. Pick the one that matches your audience, your differentiator and what you can actually back up, then execute it consistently.",
+      "whenToUse": "Designing a homepage, a signing or confirmation flow, or a brand for a product that holds or moves user funds. Also when users say a product 'feels scammy'.",
+      "steps": [
+        { "title": "Brand Recognition (mainstream users)", "detail": "Serious blues and grays, conservative type, regulatory badges above the fold, team and history, press, large user/volume numbers. Coinbase, Circle, Kraken." },
+        { "title": "Security Emphasis (custody, security-conscious users)", "detail": "Visible technical specs, prominent audit results, security education, careful confirmation flows, warnings that build confidence. Ledger, Trezor." },
+        { "title": "Transparency (crypto natives, DeFi)", "detail": "Link the contracts, clear rate and fee display, open source badges, accessible audits, on-chain verification, minimal data collection. Uniswap." },
+        { "title": "Polish (design-conscious users)", "detail": "Custom design system, smooth animations and micro-interactions, helpful empty states, good error messages, fast performance. 'If they care this much about pixels, they care about everything.' Rainbow, Phantom." },
+        { "title": "Community (community-driven protocols)", "detail": "Real testimonials with real faces and usernames, active social links, community stats, governance participation, memes and culture." },
+        { "title": "Combine and audit", "detail": "Most winners combine two (Coinbase = Brand + Security, Phantom = Polish + Transparency). List every trust signal on your homepage, check it matches your audience, and make sure every claim is verifiable." }
+      ],
+      "pitfalls": [
+        "Showing technical audits to mainstream users who don't understand them",
+        "Leaning on brand recognition with crypto natives who distrust centralization",
+        "Claiming a trust signal you can't back up"
+      ]
+    },
+    {
+      "id": "screenshot-test",
+      "name": "The Screenshot Test",
+      "sourceSlug": "the-screenshot-test",
+      "category": "brand",
+      "summary": "Every screenshot users share is free distribution. Design the emotional peaks of the journey (big win, successful transaction, milestone) to be captured, survive compression and carry your brand.",
+      "whenToUse": "Designing confirmation, success, portfolio, PnL, claim or mint screens, or any consumer product that wants organic, social-driven growth.",
+      "steps": [
+        { "title": "Find the emotional peaks", "detail": "People screenshot moments, not features: a big trade, an airdrop claim, a portfolio milestone, a rare mint. Don't reduce them to a disappearing toast." },
+        { "title": "Make a self-contained frame", "detail": "All relevant information fits in one frame. Clear numeric hierarchy, with the important number big. Bake in context: token symbols and protocol name." },
+        { "title": "Design for compression", "detail": "High contrast, large text, simple bold shapes. Light gray on white and 12px numbers turn to mush on Twitter. Dark mode usually survives better." },
+        { "title": "Build in the flex", "detail": "People share to construct identity: 'I made money, I was early, I got the rare thing.' Make that effortless (rank, rarity, green gains)." },
+        { "title": "Brand in the frame", "detail": "Logo or a distinctive palette present where the 'camera' naturally frames, without looking like an ad." },
+        { "title": "Run the test", "detail": "Screenshot your three most shareable moments, send them to yourself over a messaging app, view at normal size on a phone. Readable? Brand comes through? Tells a story alone? Would you post it?" }
+      ],
+      "pitfalls": [
+        "Screenshots that spread with no brand attribution",
+        "Branding so aggressive it discourages sharing",
+        "Forcing meme-ability; give the community distinctive raw material instead"
+      ]
+    },
+    {
+      "id": "brand-consistency-audit",
+      "name": "Brand Consistency Audit",
+      "sourceSlug": "brand-consistency-auditing",
+      "category": "brand",
+      "summary": "Crypto brands don't control their touchpoints (partners, community, listings, old docs), so inconsistency leaks trust. Map every touchpoint, score it, fix zombie assets, and keep it up quarterly.",
+      "whenToUse": "After a rebrand, before a major launch or fundraise, or when partners, listings and community assets show old or unofficial versions of the brand.",
+      "steps": [
+        { "title": "Map all touchpoints", "detail": "Owned (website desktop/mobile, iOS/Android apps, docs, blog, brand PDF, X, Discord, Telegram), partner and integration surfaces, listings (CoinGecko, CMC), GitHub, and community-made assets." },
+        { "title": "Score each touchpoint (0-100)", "detail": "Visual identity: logo correct (20), colors correct (20), typography (15), plus imagery, voice and messaging. 60-70 is typical in crypto; 85+ is rare." },
+        { "title": "Audit mobile specifically", "detail": "App icon recognizable at 60x60 on iOS and Android, store listings, notifications, splash screen. Mobile is the primary touchpoint, not an afterthought." },
+        { "title": "Equip partners", "detail": "A partner kit: logos in every format, color codes with usage, integration guidelines, approved descriptions at 10/25/50 words, approved screenshots." },
+        { "title": "Deprecate the old brand", "detail": "Week 1: update owned properties and top 10 partners, archive old assets as deprecated. Month 1: email all partners, update listings and profiles. Then hunt zombie assets." },
+        { "title": "Maintain quarterly", "detail": "Check top 20 touchpoints, new partner surfaces, mobile, social profiles, and sampled community content." }
+      ],
+      "pitfalls": [
+        "Post-rebrand zombie assets: old logo in the app, on partners, listings, GitHub avatar and old docs",
+        "Desktop-only audits",
+        "Never telling integration partners about the rebrand"
+      ]
+    }
+  ]
+}

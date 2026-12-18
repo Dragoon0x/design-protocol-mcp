@@ -1,0 +1,15 @@
+# One-click deploy on Render: New > Blueprint > point at this repo.
+services:
+  - type: web
+    name: design-protocol-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: node dist/index.js --http
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # Optional: lock Host headers to your domain(s), comma-separated, e.g. design-protocol-mcp.onrender.com
+      - key: ALLOWED_HOSTS
+        sync: false
