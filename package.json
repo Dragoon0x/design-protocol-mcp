@@ -1,6 +1,6 @@
 {
   "name": "design-protocol-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Expert product & brand design advisor for crypto/web3 teams, powered by The Protocol (designprotocol.substack.com). An MCP server for Claude, Cursor and any MCP client.",
   "type": "module",
   "bin": {
